@@ -1,0 +1,100 @@
+/* --- FRONT PAGE & HERO SECTION --- */
+.front-page-main { padding: 0 !important; margin: 0 !important; }
+.reis-hero { position: relative; background: linear-gradient(to bottom, #8ecbf1, #b5ddf7); height: 95vh; min-height: 600px; display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center; color: white; padding: 10vh 20px 0 20px; }
+.reis-hero::before { content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url("../images/hero-bg.jpg") center/cover no-repeat; opacity: 1; z-index: 1; mix-blend-mode: normal; }
+.reis-hero-content { position: relative; z-index: 2; max-width: 900px; }
+.hero-subtitle { font-size: 14px; font-weight: 600; letter-spacing: 2.5px; margin-bottom: 25px; text-transform: uppercase; border: none; color: #d9f0ff; padding: 0; }
+.hero-title { font-size: 3rem; font-weight: 600; line-height: 1.2; color: #fffcf2; }
+.hero-btn { background: var(--reis-pink); color: #fff; padding: 10px 30px; border-radius: 40px; font-size: 15px; font-weight: bold; text-decoration: none; transition: all 0.3s; display: inline-block; }
+.hero-btn:hover { background: var(--reis-pink-hover); color: #fff; }
+
+/* --- FLOATING PILL --- */
+.floating-pill { position: fixed; right: 0; top: 50%; transform: translateY(-10%) rotate(180deg); writing-mode: vertical-rl; text-orientation: mixed; background: var(--reis-pink-light); color: #333; padding: 25px 12px; font-size: 14px; font-weight: bold; border-radius: 0 12px 12px 0; text-decoration: none; letter-spacing: 1.5px; z-index: 999; transition: all 0.3s ease; white-space: nowrap; }
+@media (max-width: 768px) { .floating-pill { padding: 15px 8px; font-size: 12px; } }
+.floating-pill:hover { background: var(--reis-pink-dark); color: #fff; }
+
+/* --- FEATURES BAR --- */
+.reis-features { background: var(--reis-blue-light); display: flex; justify-content: center; align-items: center; padding: 30px 40px; gap: 60px; }
+.reis-feature { display: flex; align-items: center; gap: 15px; font-size: 12px; font-weight: 700; color: var(--text-body); }
+.reis-feature img { height: 28px; width: auto; object-fit: contain; }
+.reis-feature img.card-icon { height: 32px; }
+.reis-divider { width: 1px; height: 35px; background-color: #afcce0; }
+
+/* --- TRENDING PRODUCTS --- */
+.reis-trending-products { padding: 80px 40px; text-align: center; max-width: 1400px; margin: 0 auto; }
+.reis-trending-products .products ul, .reis-trending-products ul.products { margin: 0; }
+.reis-trending-products ul.products li.product { text-align: center; }
+.reis-trending-products ul.products li.product img { background-color: #fafafa; padding: 30px; border-radius: 12px; margin-bottom: 15px; transition: transform 0.3s; width: 100%; object-fit: contain; }
+.reis-trending-products ul.products li.product:hover img { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05); }
+.reis-trending-products ul.products li.product .woocommerce-loop-product__title { font-size: 13px !important; text-transform: uppercase; font-weight: 600 !important; color: var(--text-dark); margin-bottom: 8px; padding: 0; }
+.reis-trending-products ul.products li.product .price { font-size: 16px !important; font-weight: 600 !important; color: var(--text-dark) !important; }
+.reis-trending-products ul.products li.product .button, .reis-trending-products ul.products li.product .star-rating { display: none; }
+
+/* --- SPLIT PROMO SECTION --- */
+.reis-split-promo { display: flex; min-height: 600px; width: 100%; }
+.split-left { flex: 1; background-color: #fffafb; padding: 80px 10%; display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; }
+.split-left::before { content: ""; position: absolute; top: 50%; left: 50%; width: 200%; height: 200%; transform: translate(-50%, -50%); background: repeating-conic-gradient(#fffafb 0 10deg, #fce8e8 10deg 20deg); opacity: 0.3; z-index: 1; pointer-events: none; }
+.split-left > * { position: relative; z-index: 2; text-align: left; }
+.promo-subtitle { font-size: 12px; font-weight: 600; color: #b05a66; letter-spacing: 1px; margin-bottom: 15px; text-transform: uppercase; }
+.promo-title { font-size: 2.8rem; font-weight: 600; color: #5a2e34; line-height: 1.2; margin-bottom: 40px; }
+.promo-stats { display: flex; flex-direction: column; gap: 30px; margin-bottom: 40px; }
+.stat-item { display: flex; align-items: center; gap: 20px; }
+.stat-icon { width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; }
+.stat-icon img { width: 26px; height: 26px; object-fit: contain; }
+.heart-icon { background-color: var(--reis-pink-light); }
+.gear-icon { background-color: #d0f0ff; }
+.stat-text { display: flex; flex-direction: column; text-align: left; }
+.stat-text strong { font-size: 22px; font-weight: 600; color: var(--text-dark); }
+.stat-text span { font-size: 14px; color: #555; }
+.split-right { flex: 1; background-color: #a7d1e8; display: flex; justify-content: center; align-items: center; padding: 40px; position: relative; }
+.promo-machines-img { max-width: 90%; height: auto; object-fit: contain; }
+
+/* --- POPULAR PRODUCTS --- */
+.reis-popular-products { padding: 80px 40px; text-align: center; max-width: 1400px; margin: 0 auto; }
+.reis-popular-products ul.products li.product img { background-color: #fafafa; padding: 30px; border-radius: 12px; margin-bottom: 15px; transition: transform 0.3s; width: 100%; object-fit: contain; }
+.reis-popular-products ul.products li.product:hover img { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+.reis-popular-products ul.products li.product .woocommerce-loop-product__title { font-size: 13px !important; text-transform: uppercase; font-weight: 600 !important; color: var(--text-dark); margin-bottom: 8px; padding: 0; }
+.reis-popular-products ul.products li.product .price { font-size: 16px !important; font-weight: 600 !important; color: var(--text-dark) !important; }
+.reis-popular-products ul.products li.product .button, .reis-popular-products ul.products li.product .star-rating { display: none; }
+
+/* --- TESTIMONIALS --- */
+.reis-testimonials { background-color: var(--reis-blue-bg); position: relative; padding: 0px 40px; overflow: hidden; display: flex; align-items: center; }
+.reis-testimonials::before { content: ""; position: absolute; top: 50%; left: 50%; width: 200%; height: 200%; transform: translate(-50%, -50%); background: repeating-conic-gradient(var(--reis-blue-bg) 0 10deg, #dcf0ff 10deg 20deg); opacity: 0.4; pointer-events: none; z-index: 1; }
+.testimonials-inner { max-width: 1400px; margin: 0 auto; display: flex; gap: 40px; position: relative; z-index: 2; align-items: center; width: 100%; }
+.testimonials-content { flex: 1; text-align: left; max-width: 450px; }
+.testimonials-content .section-title { font-size: 3.2rem; color: #1e3a5a; line-height: 1.1; margin-bottom: 20px; }
+.testimonials-cards { flex: 1.5; height: 500px; display: flex; justify-content: flex-end; align-items: center; position: relative; overflow: hidden; border-radius: 20px; padding-right: 40px; }
+.cards-wrapper { display: flex; flex-direction: column; gap: 25px; align-items: flex-end; width: 100%; position: absolute; top: 50%; transform: translateY(-50%); right: 40px; }
+.testimonial-card { background: #fff; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.03); width: 100%; max-width: 480px; padding: 40px; position: relative; transition: all 0.3s ease; flex-shrink: 0; }
+.quote-svg { width: 24px; height: auto; margin-bottom: 20px; opacity: 0.8; filter: invert(56%) sepia(87%) saturate(542%) hue-rotate(309deg) brightness(101%) contrast(101%); }
+.testimonial-card p { font-size: 15px; color: var(--text-dark); line-height: 1.6; margin-bottom: 25px; font-weight: 500; font-style: normal; }
+.testimonial-user { display: flex; align-items: center; gap: 15px; }
+.testimonial-user img { width: 55px; height: 55px; border-radius: 50%; object-fit: cover; }
+.testimonial-user span { font-weight: 600; font-size: 14px; color: var(--text-dark); }
+
+/* --- CTA BANNER --- */
+.reis-cta-banner { position: relative; padding: 120px 40px; background: url("../images/cta-bg.jpg") center/cover no-repeat; text-align: center; color: white; display: flex; justify-content: center; align-items: center; }
+.cta-overlay { position: absolute; top:0; left:0; right:0; bottom:0; background: rgba(30, 84, 126, 0.4); z-index: 1; }
+.cta-content { position: relative; z-index: 2; max-width: 800px; }
+.cta-content h2 { font-size: 3rem; font-weight: 600; margin-bottom: 20px; color: #fff; border:none; }
+.cta-content p { font-size: 18px; line-height: 1.6; margin-bottom: 35px; opacity: 0.9; }
+.cta-pink-btn { background: var(--reis-pink); padding: 15px 40px; }
+
+@media (max-width: 1024px) {
+    .reis-split-promo, .testimonials-inner { flex-direction: column; text-align: center; }
+    .testimonials-content { max-width: 100%; text-align: center; margin-bottom: 40px; }
+    .testimonials-content .section-title { font-size: 2.5rem; }
+    
+    .testimonials-cards { height: auto; padding-right: 0; width: 100%; }
+    .cards-wrapper { position: relative; top: 0; right: 0; transform: none; flex-direction: column; align-items: center; gap: 0; padding: 0; }
+    .testimonial-card { width: 100%; max-width: 480px; text-align: left; }
+    .testimonial-card:not(:first-child) { display: none; }
+}
+
+@media (max-width: 768px) {
+    .hero-title, .cta-content h2 { font-size: 2.2rem; }
+    .reis-features { flex-direction: column; gap: 20px; }
+    .reis-divider { display: none; }
+    .reis-testimonials { padding: 60px 20px; }
+    .testimonial-card { padding: 30px 20px; }
+}

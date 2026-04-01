@@ -1,0 +1,81 @@
+/* --- TOPBAR --- */
+.reis-topbar { background-color: var(--reis-pink-light); padding: 10px 0; font-size: 13px; color: var(--text-body); }
+.reis-topbar-inner { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+.reis-socials { display: flex; gap: 18px; flex: 1; align-items: center; }
+.social-icon { height: 16px; width: auto; cursor: pointer; transition: all 0.2s; }
+.social-icon:hover { opacity: 0.6; transform: scale(1.1); }
+.reis-promo { flex: 2; text-align: center; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+.reis-spacer { flex: 1; }
+
+/* --- MAIN HEADER --- */
+.reis-main-header { background: var(--reis-off-white); padding: 40px 40px 40px 40px; position: relative; display: flex; justify-content: space-between; align-items: center; }
+.reis-logo { position: absolute; left: 50%; transform: translateX(-50%); text-decoration: none; display: flex; align-items: center; }
+.site-logo { max-height: 75px; width: auto; object-fit: contain; }
+
+.reis-actions { display: flex; gap: 24px; align-items: center; margin-left: auto; }
+.header-icon-link { position: relative; text-decoration: none; display: flex; align-items: center; cursor: pointer; }
+.header-action-icon { height: 22px; width: auto; transition: all 0.2s; }
+.header-icon-link:hover .header-action-icon { transform: scale(1.1); opacity: 0.7; }
+
+.cart-count { position: absolute; top: -8px; right: -10px; background: var(--reis-pink-dark); color: #fff; font-size: 11px; font-weight: bold; padding: 2px 7px; border-radius: 50%; line-height: 1; display: flex; justify-content: center; align-items: center; }
+
+/* --- HAMBURGER MENU --- */
+/* Hide Parent Theme Toggle */
+button.menu-toggle { display: none !important; }
+
+.reis-menu-toggle { display: none; background: none; border: none; padding: 10px; cursor: pointer; flex-direction: column; gap: 5px; z-index: 1001; }
+.hamburger-bar { display: block; width: 25px; height: 2px; background-color: var(--text-dark); transition: all 0.3s ease; }
+
+/* --- NAVIGATION BAR --- */
+.reis-nav-bar { background: #fdfdfd !important; width: 100% !important; display: block !important; padding: 0 0 !important; border-bottom: 1px solid rgba(0,0,0,0.03); clear: both !important; min-height: 10px; }
+.main-navigation.reis-primary-nav { float: none !important; margin: 0 auto !important; display: flex !important; justify-content: center !important; width: 100% !important; max-width: 1400px; padding: 0 !important; }
+.reis-primary-nav ul, 
+.reis-primary-nav .nav-menu { list-style: none !important; padding: 0 !important; margin: 0 !important; display: flex !important; justify-content: center !important; flex-wrap: wrap; gap: 20px; width: 100% !important; }
+.reis-primary-nav li { float: none !important; display: inline-block !important; margin: 0 !important; padding: 0 !important; }
+.reis-primary-nav a { text-decoration: none; color: #444; font-weight: 800; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; font-family: var(--font-primary); transition: color 0.2s; display: block; }
+.reis-primary-nav a:hover { color: var(--reis-pink-dark); }
+
+.mobile-only-menu-items, .mobile-only-header-actions { display: none; }
+
+/* --- MOBILE RESPONSIVE --- */
+@media (max-width: 992px) {
+    .reis-primary-nav ul, .reis-primary-nav .nav-menu { gap: 30px; }
+}
+
+@media (max-width: 768px) {
+    .desktop-only { display: none !important; }
+    .reis-topbar { display: none; }
+    
+    .reis-main-header { padding: 15px 20px; justify-content: space-between; }
+    .reis-logo { position: static; transform: none; margin: 0; }
+    .site-logo { max-height: 50px; }
+    
+    .reis-menu-toggle { display: flex; order: 3; }
+    .reis-actions { margin-left: 0; gap: 15px; }
+    
+    /* Side Menu for Mobile */
+    .reis-nav-bar { 
+        position: fixed; top: 0; right: -100%; width: 280px; height: 100vh; 
+        background: #fff; z-index: 1000; padding: 40px 30px; 
+        box-shadow: -5px 0 20px rgba(0,0,0,0.1); transition: right 0.4s ease;
+        text-align: left; display: block;
+    }
+    .reis-nav-bar.is-open { right: 0; }
+    
+    .mobile-only-header-actions { display: block; margin-bottom: 30px; }
+    .search-form { display: flex; border: 1px solid #eee; border-radius: 4px; padding: 5px; }
+    .search-field { flex: 1; border: none; padding: 8px; font-size: 14px; }
+    .search-submit { background: none; border: none; padding: 5px; }
+    .search-submit img { height: 18px; width: auto; opacity: 0.6; }
+
+    .reis-primary-nav ul, .reis-primary-nav .nav-menu { flex-direction: column; gap: 20px; display: flex; width: 100%; }
+    .reis-primary-nav a { font-size: 18px; display: block; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+    
+    .mobile-only-menu-items { display: flex; flex-direction: column; gap: 20px; margin-top: 30px; padding-top: 30px; border-top: 2px solid #f5f5f5; }
+    .mobile-only-menu-items a { font-weight: 800; color: var(--reis-pink); }
+
+    /* Hamburger Animation Triggered by JS class */
+    .reis-menu-toggle.is-active .hamburger-bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .reis-menu-toggle.is-active .hamburger-bar:nth-child(2) { opacity: 0; }
+    .reis-menu-toggle.is-active .hamburger-bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+}

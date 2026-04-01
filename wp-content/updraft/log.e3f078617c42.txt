@@ -1,0 +1,735 @@
+0000.000 (0) Opened log file at time: Sat, 28 Mar 2026 23:46:22 +0000 on https://reisandirvys.com/shop
+0000.025 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.2 WP: 6.9.4 PHP: 8.3.6 (apache2handler, Linux portal.reisandirvys.com 6.8.0-100-generic #100-Ubuntu SMP PREEMPT_DYNAMIC Tue Jan 13 16:40:06 UTC 2026 x86_64) MySQL: 11.8.6-MariaDB-ubu2404 (max packet size=16777216) WPLANG: en_US Server: Apache/2.4.58 (Ubuntu) safe_mode: 0 max_execution_time: 900 memory_limit: 4G (used: 27M | 30M) multisite: N openssl: OpenSSL 3.0.13 30 Jan 2024 mcrypt: Y LANG: C WP Proxy: disabled ZipArchive::addFile: Y
+0000.041 (0) Free space on disk containing Updraft's temporary directory: 49541.8 MB
+0000.069 (0) Tasks: Backup files: 1 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.077 (0) Semaphore (fd, wp_options) being initialised
+0000.141 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.175 (0) Set semaphore last lock (fd) time to 2026-03-28 23:46:22
+0000.200 (0) Semaphore lock (fd) complete
+0000.250 (0) Backup run: resumption=0, nonce=e3f078617c42, file_nonce=e3f078617c42 begun at=1774741582 (0s ago), job type=backup
+0000.283 (0) Scheduling a resumption (1) after 300 seconds (1774741882) in case this run gets aborted
+0000.360 (0) Checking if we have a zip executable available
+0000.375 (0) Testing: /usr/bin/zip
+0000.404 (0) Output: zip warning: binziptest/test.zip not found or empty
+0000.425 (0) Output: adding: binziptest/subdir1/	(in=0) (out=0) (stored 0%)
+0000.441 (0) Output: adding: binziptest/subdir1/subdir2/	(in=0) (out=0) (stored 0%)
+0000.458 (0) Output: adding: binziptest/subdir1/subdir2/test.html	(in=131) (out=107) (deflated 18%)
+0000.483 (0) Output: total bytes=131, compressed=107 -> 18% savings
+0000.513 (0) Output: adding: binziptest/subdir1/subdir2/test2.html	(in=138) (out=113) (deflated 18%)
+0000.525 (0) Output: total bytes=269, compressed=220 -> 18% savings
+0000.561 (0) Working binary zip found: /usr/bin/zip
+0000.600 (0) Zip engine: found/will use a binary zip: /usr/bin/zip
+0000.617 (0) Creation of backups of directories: beginning
+0000.683 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0001.177 (0) Total entities for the zip file: 3695 directories, 20104 files (0 skipped as non-modified), 257.3 MB
+0001.195 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0001.219 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0001.235 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 300 files added (on-disk size: 0 KB)
+0001.252 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 400 files added (on-disk size: 0 KB)
+0001.269 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 500 files added (on-disk size: 0 KB)
+0001.294 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 600 files added (on-disk size: 0 KB)
+0001.319 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 700 files added (on-disk size: 0 KB)
+0001.335 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 800 files added (on-disk size: 0 KB)
+0001.352 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 900 files added (on-disk size: 0 KB)
+0001.368 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0001.392 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (8.4 MB, 20104 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0002.008 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: size is now: 4.10 MB
+0002.047 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1100 files added (on-disk size: 4194.6 KB)
+0002.072 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1200 files added (on-disk size: 4194.6 KB)
+0002.097 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1300 files added (on-disk size: 4194.6 KB)
+0002.113 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1400 files added (on-disk size: 4194.6 KB)
+0002.127 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1500 files added (on-disk size: 4194.6 KB)
+0002.146 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1600 files added (on-disk size: 4194.6 KB)
+0002.163 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 25 MB added on this batch (26.7 MB, 20104 files batched, 699 (1700) added so far); re-opening (prior size: 4194.6 KB)
+0003.410 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: size is now: 10.40 MB
+0003.450 (0) A useful amount of data was added after this amount of zip processing: 2.2 s (normalised: 2 s, rate: 12703.7 KB/s)
+0003.483 (0) Performance is good - will increase the amount of data we attempt to batch (time=2.1517870426178, normalised_time=2.0151625084029, max_time=3.4665122032166, data points known=1, old_max_bytes=26214400, new_max_bytes=78051471)
+0003.525 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1700 files added (on-disk size: 10663.3 KB)
+0003.555 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1800 files added (on-disk size: 10663.3 KB)
+0003.572 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 1900 files added (on-disk size: 10663.3 KB)
+0003.588 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2000 files added (on-disk size: 10663.3 KB)
+0003.613 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2100 files added (on-disk size: 10663.3 KB)
+0003.638 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2200 files added (on-disk size: 10663.3 KB)
+0003.655 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2300 files added (on-disk size: 10663.3 KB)
+0003.672 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2400 files added (on-disk size: 10663.3 KB)
+0003.688 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2500 files added (on-disk size: 10663.3 KB)
+0003.714 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2600 files added (on-disk size: 10663.3 KB)
+0003.730 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2700 files added (on-disk size: 10663.3 KB)
+0003.742 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (32 MB, 20104 files batched, 1001 (2701) added so far); re-opening (prior size: 10663.3 KB)
+0005.620 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: size is now: 19.30 MB
+0005.655 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2800 files added (on-disk size: 19755.2 KB)
+0005.669 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 2900 files added (on-disk size: 19755.2 KB)
+0005.688 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3000 files added (on-disk size: 19755.2 KB)
+0005.705 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3100 files added (on-disk size: 19755.2 KB)
+0005.722 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3200 files added (on-disk size: 19755.2 KB)
+0005.739 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3300 files added (on-disk size: 19755.2 KB)
+0005.755 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3400 files added (on-disk size: 19755.2 KB)
+0005.772 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3500 files added (on-disk size: 19755.2 KB)
+0005.789 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3600 files added (on-disk size: 19755.2 KB)
+0005.805 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3700 files added (on-disk size: 19755.2 KB)
+0005.817 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (11 MB, 20104 files batched, 1001 (3702) added so far); re-opening (prior size: 19755.2 KB)
+0006.415 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: size is now: 23.70 MB
+0006.464 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3800 files added (on-disk size: 24244.8 KB)
+0006.481 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 3900 files added (on-disk size: 24244.8 KB)
+0006.497 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4000 files added (on-disk size: 24244.8 KB)
+0006.514 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4100 files added (on-disk size: 24244.8 KB)
+0006.531 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4200 files added (on-disk size: 24244.8 KB)
+0006.547 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4300 files added (on-disk size: 24244.8 KB)
+0006.581 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4400 files added (on-disk size: 24244.8 KB)
+0006.598 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4500 files added (on-disk size: 24244.8 KB)
+0006.614 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4600 files added (on-disk size: 24244.8 KB)
+0006.631 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4700 files added (on-disk size: 24244.8 KB)
+0006.643 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (9.8 MB, 20104 files batched, 1001 (4703) added so far); re-opening (prior size: 24244.8 KB)
+0007.090 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: size is now: 28.90 MB
+0007.123 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4800 files added (on-disk size: 29581.1 KB)
+0007.140 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 4900 files added (on-disk size: 29581.1 KB)
+0007.156 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5000 files added (on-disk size: 29581.1 KB)
+0007.173 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5100 files added (on-disk size: 29581.1 KB)
+0007.190 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5200 files added (on-disk size: 29581.1 KB)
+0007.223 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5300 files added (on-disk size: 29581.1 KB)
+0007.240 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5400 files added (on-disk size: 29581.1 KB)
+0007.256 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5500 files added (on-disk size: 29581.1 KB)
+0007.273 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5600 files added (on-disk size: 29581.1 KB)
+0007.289 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5700 files added (on-disk size: 29581.1 KB)
+0007.301 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (2.6 MB, 20104 files batched, 1001 (5704) added so far); re-opening (prior size: 29581.1 KB)
+0007.612 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5800 files added (on-disk size: 30557.1 KB)
+0007.628 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 5900 files added (on-disk size: 30557.1 KB)
+0007.645 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6000 files added (on-disk size: 30557.1 KB)
+0007.662 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6100 files added (on-disk size: 30557.1 KB)
+0007.679 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6200 files added (on-disk size: 30557.1 KB)
+0007.698 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6300 files added (on-disk size: 30557.1 KB)
+0007.715 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6400 files added (on-disk size: 30557.1 KB)
+0007.731 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6500 files added (on-disk size: 30557.1 KB)
+0007.748 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6600 files added (on-disk size: 30557.1 KB)
+0007.765 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6700 files added (on-disk size: 30557.1 KB)
+0007.777 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (3.8 MB, 20104 files batched, 1001 (6705) added so far); re-opening (prior size: 30557.1 KB)
+0008.165 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6800 files added (on-disk size: 31828.6 KB)
+0008.182 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 6900 files added (on-disk size: 31828.6 KB)
+0008.198 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7000 files added (on-disk size: 31828.6 KB)
+0008.215 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7100 files added (on-disk size: 31828.6 KB)
+0008.231 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7200 files added (on-disk size: 31828.6 KB)
+0008.248 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7300 files added (on-disk size: 31828.6 KB)
+0008.265 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7400 files added (on-disk size: 31828.6 KB)
+0008.281 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7500 files added (on-disk size: 31828.6 KB)
+0008.298 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7600 files added (on-disk size: 31828.6 KB)
+0008.315 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7700 files added (on-disk size: 31828.6 KB)
+0008.327 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (13.2 MB, 20104 files batched, 1001 (7706) added so far); re-opening (prior size: 31828.6 KB)
+0009.026 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: size is now: 38.00 MB
+0009.074 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7800 files added (on-disk size: 38890 KB)
+0009.091 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 7900 files added (on-disk size: 38890 KB)
+0009.107 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8000 files added (on-disk size: 38890 KB)
+0009.124 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8100 files added (on-disk size: 38890 KB)
+0009.141 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8200 files added (on-disk size: 38890 KB)
+0009.159 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8300 files added (on-disk size: 38890 KB)
+0009.174 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8400 files added (on-disk size: 38890 KB)
+0009.191 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8500 files added (on-disk size: 38890 KB)
+0009.207 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8600 files added (on-disk size: 38890 KB)
+0009.224 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8700 files added (on-disk size: 38890 KB)
+0009.236 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (30.1 MB, 20104 files batched, 1001 (8707) added so far); re-opening (prior size: 38890 KB)
+0011.145 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: size is now: 46.30 MB
+0011.175 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8800 files added (on-disk size: 47430.9 KB)
+0011.192 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 8900 files added (on-disk size: 47430.9 KB)
+0011.209 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9000 files added (on-disk size: 47430.9 KB)
+0011.226 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9100 files added (on-disk size: 47430.9 KB)
+0011.242 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9200 files added (on-disk size: 47430.9 KB)
+0011.259 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9300 files added (on-disk size: 47430.9 KB)
+0011.276 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9400 files added (on-disk size: 47430.9 KB)
+0011.292 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9500 files added (on-disk size: 47430.9 KB)
+0011.309 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9600 files added (on-disk size: 47430.9 KB)
+0011.326 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9700 files added (on-disk size: 47430.9 KB)
+0011.338 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (9.2 MB, 20104 files batched, 1001 (9708) added so far); re-opening (prior size: 47430.9 KB)
+0012.076 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9800 files added (on-disk size: 50390.7 KB)
+0012.093 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 9900 files added (on-disk size: 50390.7 KB)
+0012.109 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10000 files added (on-disk size: 50390.7 KB)
+0012.126 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10100 files added (on-disk size: 50390.7 KB)
+0012.143 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10200 files added (on-disk size: 50390.7 KB)
+0012.159 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10300 files added (on-disk size: 50390.7 KB)
+0012.176 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10400 files added (on-disk size: 50390.7 KB)
+0012.193 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10500 files added (on-disk size: 50390.7 KB)
+0012.209 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10600 files added (on-disk size: 50390.7 KB)
+0012.226 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10700 files added (on-disk size: 50390.7 KB)
+0012.247 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (11.3 MB, 20104 files batched, 1001 (10709) added so far); re-opening (prior size: 50390.7 KB)
+0013.051 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10800 files added (on-disk size: 54400.9 KB)
+0013.068 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 10900 files added (on-disk size: 54400.9 KB)
+0013.085 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11000 files added (on-disk size: 54400.9 KB)
+0013.102 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11100 files added (on-disk size: 54400.9 KB)
+0013.127 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11200 files added (on-disk size: 54400.9 KB)
+0013.144 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11300 files added (on-disk size: 54400.9 KB)
+0013.157 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11400 files added (on-disk size: 54400.9 KB)
+0013.173 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11500 files added (on-disk size: 54400.9 KB)
+0013.190 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11600 files added (on-disk size: 54400.9 KB)
+0013.218 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11700 files added (on-disk size: 54400.9 KB)
+0013.231 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (17.9 MB, 20104 files batched, 1001 (11710) added so far); re-opening (prior size: 54400.9 KB)
+0014.327 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11800 files added (on-disk size: 61026.4 KB)
+0014.344 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 11900 files added (on-disk size: 61026.4 KB)
+0014.360 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12000 files added (on-disk size: 61026.4 KB)
+0014.377 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12100 files added (on-disk size: 61026.4 KB)
+0014.394 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12200 files added (on-disk size: 61026.4 KB)
+0014.410 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12300 files added (on-disk size: 61026.4 KB)
+0014.427 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12400 files added (on-disk size: 61026.4 KB)
+0014.444 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12500 files added (on-disk size: 61026.4 KB)
+0014.460 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12600 files added (on-disk size: 61026.4 KB)
+0014.477 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12700 files added (on-disk size: 61026.4 KB)
+0014.489 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (11.2 MB, 20104 files batched, 1001 (12711) added so far); re-opening (prior size: 61026.4 KB)
+0015.302 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12800 files added (on-disk size: 65838.3 KB)
+0015.319 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 12900 files added (on-disk size: 65838.3 KB)
+0015.336 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13000 files added (on-disk size: 65838.3 KB)
+0015.352 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13100 files added (on-disk size: 65838.3 KB)
+0015.386 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13200 files added (on-disk size: 65838.3 KB)
+0015.402 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13300 files added (on-disk size: 65838.3 KB)
+0015.419 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13400 files added (on-disk size: 65838.3 KB)
+0015.436 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13500 files added (on-disk size: 65838.3 KB)
+0015.452 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13600 files added (on-disk size: 65838.3 KB)
+0015.469 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13700 files added (on-disk size: 65838.3 KB)
+0015.481 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (13.2 MB, 20104 files batched, 1001 (13712) added so far); re-opening (prior size: 65838.3 KB)
+0016.458 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13800 files added (on-disk size: 71073.5 KB)
+0016.474 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 13900 files added (on-disk size: 71073.5 KB)
+0016.494 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14000 files added (on-disk size: 71073.5 KB)
+0016.511 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14100 files added (on-disk size: 71073.5 KB)
+0016.528 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14200 files added (on-disk size: 71073.5 KB)
+0016.545 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14300 files added (on-disk size: 71073.5 KB)
+0016.561 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14400 files added (on-disk size: 71073.5 KB)
+0016.578 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14500 files added (on-disk size: 71073.5 KB)
+0016.595 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14600 files added (on-disk size: 71073.5 KB)
+0016.611 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14700 files added (on-disk size: 71073.5 KB)
+0016.624 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (5.7 MB, 20104 files batched, 1001 (14713) added so far); re-opening (prior size: 71073.5 KB)
+0017.200 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14800 files added (on-disk size: 72833.6 KB)
+0017.217 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 14900 files added (on-disk size: 72833.6 KB)
+0017.233 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15000 files added (on-disk size: 72833.6 KB)
+0017.250 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15100 files added (on-disk size: 72833.6 KB)
+0017.270 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15200 files added (on-disk size: 72833.6 KB)
+0017.287 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15300 files added (on-disk size: 72833.6 KB)
+0017.303 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15400 files added (on-disk size: 72833.6 KB)
+0017.320 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15500 files added (on-disk size: 72833.6 KB)
+0017.337 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15600 files added (on-disk size: 72833.6 KB)
+0017.353 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15700 files added (on-disk size: 72833.6 KB)
+0017.366 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (5.5 MB, 20104 files batched, 1001 (15714) added so far); re-opening (prior size: 72833.6 KB)
+0017.978 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15800 files added (on-disk size: 74664.1 KB)
+0017.995 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 15900 files added (on-disk size: 74664.1 KB)
+0018.012 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16000 files added (on-disk size: 74664.1 KB)
+0018.037 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16100 files added (on-disk size: 74664.1 KB)
+0018.054 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16200 files added (on-disk size: 74664.1 KB)
+0018.070 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16300 files added (on-disk size: 74664.1 KB)
+0018.087 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16400 files added (on-disk size: 74664.1 KB)
+0018.104 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16500 files added (on-disk size: 74664.1 KB)
+0018.121 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16600 files added (on-disk size: 74664.1 KB)
+0018.137 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16700 files added (on-disk size: 74664.1 KB)
+0018.149 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (8.4 MB, 20104 files batched, 1001 (16715) added so far); re-opening (prior size: 74664.1 KB)
+0018.879 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16800 files added (on-disk size: 77214.1 KB)
+0018.896 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 16900 files added (on-disk size: 77214.1 KB)
+0018.913 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17000 files added (on-disk size: 77214.1 KB)
+0018.929 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17100 files added (on-disk size: 77214.1 KB)
+0018.946 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17200 files added (on-disk size: 77214.1 KB)
+0018.963 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17300 files added (on-disk size: 77214.1 KB)
+0018.979 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17400 files added (on-disk size: 77214.1 KB)
+0018.996 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17500 files added (on-disk size: 77214.1 KB)
+0019.013 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17600 files added (on-disk size: 77214.1 KB)
+0019.029 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17700 files added (on-disk size: 77214.1 KB)
+0019.042 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (7.3 MB, 20104 files batched, 1001 (17716) added so far); re-opening (prior size: 77214.1 KB)
+0019.737 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17800 files added (on-disk size: 79664.5 KB)
+0019.755 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 17900 files added (on-disk size: 79664.5 KB)
+0019.772 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18000 files added (on-disk size: 79664.5 KB)
+0019.813 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18100 files added (on-disk size: 79664.5 KB)
+0019.830 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18200 files added (on-disk size: 79664.5 KB)
+0019.846 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18300 files added (on-disk size: 79664.5 KB)
+0019.863 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18400 files added (on-disk size: 79664.5 KB)
+0019.880 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18500 files added (on-disk size: 79664.5 KB)
+0019.896 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18600 files added (on-disk size: 79664.5 KB)
+0019.913 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18700 files added (on-disk size: 79664.5 KB)
+0019.926 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (15.5 MB, 20104 files batched, 1001 (18717) added so far); re-opening (prior size: 79664.5 KB)
+0020.838 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18800 files added (on-disk size: 88061.9 KB)
+0020.855 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 18900 files added (on-disk size: 88061.9 KB)
+0020.872 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19000 files added (on-disk size: 88061.9 KB)
+0020.888 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19100 files added (on-disk size: 88061.9 KB)
+0020.905 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19200 files added (on-disk size: 88061.9 KB)
+0020.922 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19300 files added (on-disk size: 88061.9 KB)
+0020.939 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19400 files added (on-disk size: 88061.9 KB)
+0020.955 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19500 files added (on-disk size: 88061.9 KB)
+0020.972 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19600 files added (on-disk size: 88061.9 KB)
+0020.989 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19700 files added (on-disk size: 88061.9 KB)
+0021.001 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (10.1 MB, 20104 files batched, 1001 (19718) added so far); re-opening (prior size: 88061.9 KB)
+0021.796 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19800 files added (on-disk size: 90793.4 KB)
+0021.814 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 19900 files added (on-disk size: 90793.4 KB)
+0021.831 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 20000 files added (on-disk size: 90793.4 KB)
+0021.847 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.tmp: 20100 files added (on-disk size: 90793.4 KB)
+0022.882 (0) Creating zip file manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.list-temp.tmp)
+0022.957 (0) Successfully created zip file manifest (size: 1870072)
+0024.143 (0) Created plugins zip (0) - 92305.8 KB in 23.4 s (3940.4 KB/s) (sha1: 24d642af56a049083f9957657c82eae6ecf016ce, sha256: c33517cd1c695e78c15740d8c290ef0be7bfa7c8cae465d1ce0d410f7f81ff29)
+0024.210 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0024.227 (0) No remote despatch: user chose no remote backup service
+0024.244 (0) Recording as successfully uploaded: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip
+0024.277 (0) Deleting zip manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip.list.tmp)
+0024.311 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0024.328 (0) Number of backup sets in history: 0; groups (db): 1
+0024.369 (0) Number of backup sets in history: 0; groups (files): 1
+0024.385 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0024.511 (0) Beginning creation of dump of themes (split every: 400 MB)
+0024.636 (0) Total entities for the zip file: 410 directories, 1292 files (0 skipped as non-modified), 41.5 MB
+0024.672 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0024.688 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0024.705 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0024.723 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0024.740 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0024.757 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0024.774 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 700 files added (on-disk size: 0 KB)
+0024.790 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 800 files added (on-disk size: 0 KB)
+0024.807 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 900 files added (on-disk size: 0 KB)
+0024.824 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0024.836 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 1000 files added on this batch (34.9 MB, 1292 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0026.804 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: size is now: 20.80 MB
+0026.842 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 1100 files added (on-disk size: 21284.2 KB)
+0026.859 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.tmp: 1200 files added (on-disk size: 21284.2 KB)
+0027.423 (0) Creating zip file manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.list-temp.tmp)
+0027.444 (0) Successfully created zip file manifest (size: 102002)
+0027.804 (0) Created themes zip (0) - 23062.8 KB in 3.2 s (7113.2 KB/s) (sha1: 723ad2757f4ce90851a180c54ee65de63c6c0aad, sha256: e3d880abc9cbd04ee57e10f4c262c970275a754b3176aa3cbb05cd3607137b25)
+0027.855 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0027.871 (0) No remote despatch: user chose no remote backup service
+0027.888 (0) Recording as successfully uploaded: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip
+0027.921 (0) Deleting zip manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip.list.tmp)
+0027.955 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0027.972 (0) Number of backup sets in history: 0; groups (db): 1
+0027.988 (0) Number of backup sets in history: 0; groups (files): 1
+0028.005 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0028.072 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0028.088 (0) Looking for candidates to backup in: /var/www/shop/wp-content/uploads
+0028.105 (0) finding files: elementor: adding to list (1)
+0028.121 (0) finding files: woocommerce-placeholder-416x416.webp: adding to list (2)
+0028.138 (0) finding files: .112875d9-7f25-4b23-b0d1-f838c0a58cb9-wpmdb-scandir-manifest: adding to list (3)
+0028.155 (0) finding files: ast-block-templates-json: adding to list (4)
+0028.171 (0) finding files: woocommerce-placeholder-600x600.webp: adding to list (5)
+0028.188 (0) finding files: .112875d9-7f25-4b23-b0d1-f838c0a58cb9-manifest: adding to list (6)
+0028.205 (0) finding files: woocommerce-placeholder.webp: adding to list (7)
+0028.221 (0) finding files: wc-logs: adding to list (8)
+0028.238 (0) finding files: fonts: adding to list (9)
+0028.255 (0) finding files: astra-docs: adding to list (10)
+0028.271 (0) finding files: 2026: adding to list (11)
+0028.288 (0) finding files: surerank: adding to list (12)
+0028.305 (0) finding files: ai-builder: adding to list (13)
+0028.338 (0) finding files: woocommerce_uploads: adding to list (14)
+0028.355 (0) finding files: woocommerce-placeholder-100x100.webp: adding to list (15)
+0028.372 (0) finding files: woocommerce-placeholder-300x300.webp: adding to list (16)
+0028.388 (0) finding files: astra-sites: adding to list (17)
+0028.405 (0) finding files: wpforms: adding to list (18)
+0028.422 (0) finding files: woocommerce-placeholder-324x324.webp: adding to list (19)
+0028.438 (0) finding files: 2025: adding to list (20)
+0028.455 (0) finding files: wp-migrate-db: adding to list (21)
+0028.472 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0028.532 (0) Total entities for the zip file: 22 directories, 466 files (0 skipped as non-modified), 80 MB
+0028.552 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0028.568 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0028.582 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip.tmp: 300 files added (on-disk size: 0 KB)
+0028.599 (0) Zip: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip.tmp: 400 files added (on-disk size: 0 KB)
+0028.614 (0) Adding batch to zip file (UpdraftPlus_BinZip): over 74.4 MB added on this batch (80 MB, 466 files batched, 463 (463) added so far); re-opening (prior size: 0 KB)
+0029.853 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip.tmp: size is now: 57.30 MB
+0029.881 (0) A useful amount of data was added after this amount of zip processing: 1.6 s (normalised: 1.5 s, rate: 51787.8 KB/s)
+0029.914 (0) Performance is good - will increase the amount of data we attempt to batch (time=1.5824289321899, normalised_time=1.4718163349511, max_time=29.897158145905, data points known=1, old_max_bytes=78051471, new_max_bytes=209715200)
+0030.062 (0) Creating zip file manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip.list-temp.tmp)
+0030.074 (0) Successfully created zip file manifest (size: 30124)
+0030.881 (0) Created uploads zip (0) - 58703.5 KB in 2.4 s (24719.8 KB/s) (sha1: 3fd22e24d51b5407a98707a6e151b4ccfb505f00, sha256: 6f3a69980d5836027a43748317fd71f3465207873e9bda2d96611e01b37a482f)
+0030.931 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0030.948 (0) No remote despatch: user chose no remote backup service
+0030.965 (0) Recording as successfully uploaded: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip
+0030.998 (0) Deleting zip manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip.list.tmp)
+0031.031 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0031.074 (0) Number of backup sets in history: 0; groups (db): 1
+0031.090 (0) Number of backup sets in history: 0; groups (files): 1
+0031.107 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0031.173 (0) Beginning creation of dump of mu-plugins (split every: 400 MB)
+0031.207 (0) Total entities for the zip file: 1 directories, 2 files (0 skipped as non-modified), 0 MB
+0031.229 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-mu-plugins.zip.tmp: size is now: 0.00 MB
+0031.257 (0) Creating zip file manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-mu-plugins.zip.list-temp.tmp)
+0031.274 (0) Successfully created zip file manifest (size: 128)
+0031.340 (0) Created mu-plugins zip (0) - 2.6 KB in 0.1 s (20 KB/s) (sha1: 9448fd4a77041e8f7e2cb2721ba0d3709b97bcc2, sha256: 84264b46d7fa0420c45fb0e11c3ea6f2de0f0fceea1f20644499d0537a9dda0c)
+0031.390 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0031.407 (0) No remote despatch: user chose no remote backup service
+0031.424 (0) Recording as successfully uploaded: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-mu-plugins.zip
+0031.457 (0) Deleting zip manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-mu-plugins.zip.list.tmp)
+0031.490 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0031.507 (0) Number of backup sets in history: 0; groups (db): 1
+0031.524 (0) Number of backup sets in history: 0; groups (files): 1
+0031.540 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0031.607 (0) Beginning backup of other directories found in the content directory (index: 0)
+0031.624 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0031.640 (0) Looking for candidates to backup in: /var/www/shop/wp-content
+0031.657 (0) finding files: plugins: skipping: this is the plugins directory
+0031.674 (0) finding files: themes: skipping: this is the themes directory
+0031.690 (0) finding files: updraft: skipping: this is the updraft directory
+0031.707 (0) finding files: mu-plugins: skipping: this is the mu-plugins directory
+0031.724 (0) finding files: upgrade-temp-backup: adding to list (1)
+0031.740 (0) finding files: upgrade: skipping: excluded by options
+0031.757 (0) finding files: cache: skipping: excluded by options
+0031.774 (0) finding files: index.php: adding to list (2)
+0031.790 (0) finding files: uploads: skipping: this is the uploads directory
+0031.824 (0) Total entities for the zip file: 1 directories, 1 files (0 skipped as non-modified), 0 MB
+0031.852 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-others.zip.tmp: size is now: 0.00 MB
+0031.883 (0) Creating zip file manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-others.zip.list-temp.tmp)
+0031.899 (0) Successfully created zip file manifest (size: 43)
+0031.966 (0) Created others zip (0) - 0.4 KB in 0.1 s (2.5 KB/s) (sha1: b675c7294ba9ccc764645b7db0bbcca0378f2cf8, sha256: 0768a9b84662554a3308e5faf254f954db9a97bc07f9b31fa91b98c9bdd62d8b)
+0032.016 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0032.032 (0) No remote despatch: user chose no remote backup service
+0032.049 (0) Recording as successfully uploaded: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-others.zip
+0032.082 (0) Deleting zip manifest (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-others.zip.list.tmp)
+0032.116 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0032.133 (0) Number of backup sets in history: 0; groups (db): 1
+0032.149 (0) Number of backup sets in history: 0; groups (files): 1
+0032.182 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0032.282 (0) Saving backup status to database (elements: 10)
+0032.316 (0) Beginning creation of database dump (WordPress DB)
+0032.333 (0) SQL compatibility mode is: ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+0032.366 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0032.531 (0) Output: /*M!999999\- enable the sandbox mode */ \n/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*M!100616 SET @OLD_NOTE_VERBOSITY=@@NOTE_VERBOSITY, NOTE_VERBOSITY=0 */;\nDROP TABLE IF EXISTS `wp_options`;\n/*!40101 SET @saved_cs_client     = @@character_set_c (truncated - 1616 bytes total)
+0032.541 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0032.616 (0) Table wp_options: Total expected rows (approximate): 1256
+0032.737 (0) Table wp_options: Rows added in this batch (next record: 27553): 1198 (uncompressed bytes in this segment=2359082) in 0.14 seconds
+0032.800 (0) Table wp_options: finishing file(s) (2, 232.3 KB)
+0032.851 (0) Table wp_users: Total expected rows (via COUNT): 3
+0032.866 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0032.901 (0) Table wp_users: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=1522) in 0.07 seconds
+0032.950 (0) Table wp_users: finishing file(s) (2, 0.8 KB)
+0033.000 (0) Table wp_usermeta: Total expected rows (via COUNT): 130
+0033.017 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.054 (0) Table wp_usermeta: Rows added in this batch (next record: 157): 130 (uncompressed bytes in this segment=10052) in 0.07 seconds
+0033.125 (0) Table wp_usermeta: finishing file(s) (2, 3.5 KB)
+0033.309 (0) Table wp_actionscheduler_actions: Total expected rows (approximate): 1009
+0033.470 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 2477): 1141 (uncompressed bytes in this segment=474110) in 0.29 seconds
+0033.551 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 33.7 KB)
+0033.604 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0033.618 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=626) in 0.02 seconds
+0033.667 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0033.787 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 15
+0033.809 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.844 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 15): 15 (uncompressed bytes in this segment=1060) in 0.12 seconds
+0033.893 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.6 KB)
+0033.929 (0) Table wp_actionscheduler_logs: Total expected rows (approximate): 3421
+0034.534 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 7299): 3382 (uncompressed bytes in this segment=307486) in 0.61 seconds
+0034.585 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 28.4 KB)
+0034.668 (0) Table wp_commentmeta: Total expected rows (via COUNT): 12
+0034.685 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0034.719 (0) Table wp_commentmeta: Rows added in this batch (next record: 12): 12 (uncompressed bytes in this segment=1159) in 0.10 seconds
+0034.802 (0) Table wp_commentmeta: finishing file(s) (2, 0.5 KB)
+0034.840 (0) Table wp_comments: Total expected rows (via COUNT): 19
+0034.852 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0034.871 (0) Table wp_comments: Rows added in this batch (next record: 19): 19 (uncompressed bytes in this segment=6215) in 0.03 seconds
+0034.918 (0) Table wp_comments: finishing file(s) (2, 1.4 KB)
+0034.965 (0) Table wp_links: Total expected rows (via COUNT): 0
+0035.033 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1027) in 0.08 seconds
+0035.669 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0036.819 (0) Table wp_postmeta: Total expected rows (approximate): 6250
+0037.042 (0) Table wp_postmeta: Rows added in this batch (next record: 8328): 6167 (uncompressed bytes in this segment=3678423) in 1.34 seconds
+0037.152 (0) Table wp_postmeta: finishing file(s) (2, 156.7 KB)
+0037.811 (0) Table wp_posts: Total expected rows (via COUNT): 579
+0037.988 (0) Table wp_posts: Rows added in this batch (next record: 979): 579 (uncompressed bytes in this segment=3474961) in 0.80 seconds
+0038.136 (0) Table wp_posts: finishing file(s) (2, 254.6 KB)
+0038.223 (0) Table wp_term_relationships: Total expected rows (approximate): 280
+0038.255 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 262 (uncompressed bytes in this segment=4485) in 0.03 seconds
+0038.303 (0) Table wp_term_relationships: finishing file(s) (2, 1.1 KB)
+0038.353 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 59
+0038.370 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0038.405 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 62): 59 (uncompressed bytes in this segment=3011) in 0.07 seconds
+0038.470 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.9 KB)
+0038.537 (0) Table wp_termmeta: Total expected rows (via COUNT): 140
+0038.553 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0038.590 (0) Table wp_termmeta: Rows added in this batch (next record: 149): 140 (uncompressed bytes in this segment=38343) in 0.08 seconds
+0038.653 (0) Table wp_termmeta: finishing file(s) (2, 2 KB)
+0038.690 (0) Table wp_terms: Total expected rows (via COUNT): 59
+0038.703 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0038.755 (0) Table wp_terms: Rows added in this batch (next record: 62): 59 (uncompressed bytes in this segment=3230) in 0.07 seconds
+0038.804 (0) Table wp_terms: finishing file(s) (2, 1.3 KB)
+0038.857 (0) Table wp_wc_category_lookup: Total expected rows (approximate): 41
+0039.074 (0) Table wp_wc_category_lookup: Rows added in this batch (next record: 1000): 41 (uncompressed bytes in this segment=1030) in 0.22 seconds
+0039.262 (0) Table wp_wc_category_lookup: finishing file(s) (2, 0.5 KB)
+0039.307 (0) Table wp_wc_product_meta_lookup: Total expected rows (via COUNT): 126
+0039.321 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0039.365 (0) Table wp_wc_product_meta_lookup: Rows added in this batch (next record: 698): 126 (uncompressed bytes in this segment=14662) in 0.08 seconds
+0039.413 (0) Table wp_wc_product_meta_lookup: finishing file(s) (2, 2.6 KB)
+0039.448 (0) Table wp_wc_reserved_stock: Total expected rows (approximate): 0
+0039.514 (0) Table wp_wc_reserved_stock: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=663) in 0.07 seconds
+0039.563 (0) Table wp_wc_reserved_stock: finishing file(s) (2, 0.4 KB)
+0039.599 (0) Table wp_wc_tax_rate_classes: Total expected rows (via COUNT): 2
+0039.613 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0039.647 (0) Table wp_wc_tax_rate_classes: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=750) in 0.05 seconds
+0039.696 (0) Table wp_wc_tax_rate_classes: finishing file(s) (2, 0.4 KB)
+0039.763 (0) Table wp_woocommerce_order_itemmeta: Total expected rows (via COUNT): 64
+0039.780 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0039.815 (0) Table wp_woocommerce_order_itemmeta: Rows added in this batch (next record: 88): 64 (uncompressed bytes in this segment=3169) in 0.07 seconds
+0039.880 (0) Table wp_woocommerce_order_itemmeta: finishing file(s) (2, 1 KB)
+0039.955 (0) Table wp_woocommerce_payment_tokenmeta: Total expected rows (via COUNT): 0
+0039.989 (0) Table wp_woocommerce_payment_tokenmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=749) in 0.07 seconds
+0040.255 (0) Table wp_woocommerce_payment_tokenmeta: finishing file(s) (2, 0.4 KB)
+0040.272 (0) Skipping table (lacks our prefix (wp_)): _mig_queue_failures
+0040.289 (0) Skipping table (lacks our prefix (wp_)): _mig_queue_jobs
+0040.305 (0) Skipping table (lacks our prefix (wp_)): _mig_wpmdb_alter_statements
+0040.357 (0) Table wp_e_events: Total expected rows (via COUNT): 0
+0040.400 (0) Table wp_e_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=511) in 0.06 seconds
+0040.447 (0) Table wp_e_events: finishing file(s) (2, 0.3 KB)
+0040.531 (0) Table wp_jetpack_sync_queue: Total expected rows (via COUNT): 1
+0040.547 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0040.581 (0) Table wp_jetpack_sync_queue: Rows added in this batch (next record: 43): 1 (uncompressed bytes in this segment=2183) in 0.10 seconds
+0040.664 (0) Table wp_jetpack_sync_queue: finishing file(s) (2, 0.9 KB)
+0040.714 (0) Table wp_wc_admin_note_actions: Total expected rows (via COUNT): 103
+0040.731 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0040.770 (0) Table wp_wc_admin_note_actions: Rows added in this batch (next record: 6819): 103 (uncompressed bytes in this segment=19567) in 0.07 seconds
+0040.831 (0) Table wp_wc_admin_note_actions: finishing file(s) (2, 3.4 KB)
+0040.881 (0) Table wp_wc_admin_notes: Total expected rows (via COUNT): 75
+0040.898 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0040.941 (0) Table wp_wc_admin_notes: Rows added in this batch (next record: 75): 75 (uncompressed bytes in this segment=36248) in 0.08 seconds
+0041.431 (0) Table wp_wc_admin_notes: finishing file(s) (2, 8.5 KB)
+0041.753 (0) Table wp_wc_customer_lookup: Total expected rows (via COUNT): 3
+0041.798 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0041.859 (0) Table wp_wc_customer_lookup: Rows added in this batch (next record: 4): 3 (uncompressed bytes in this segment=1468) in 0.39 seconds
+0041.931 (0) Table wp_wc_customer_lookup: finishing file(s) (2, 0.7 KB)
+0041.981 (0) Table wp_wc_download_log: Total expected rows (via COUNT): 0
+0042.023 (0) Table wp_wc_download_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=716) in 0.06 seconds
+0042.073 (0) Table wp_wc_download_log: finishing file(s) (2, 0.4 KB)
+0042.122 (0) Table wp_wc_order_addresses: Total expected rows (via COUNT): 0
+0042.146 (0) Table wp_wc_order_addresses: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1058) in 0.04 seconds
+0042.198 (0) Table wp_wc_order_addresses: finishing file(s) (2, 0.5 KB)
+0042.392 (0) Table wp_wc_order_coupon_lookup: Total expected rows (approximate): 0
+0042.441 (0) Table wp_wc_order_coupon_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=715) in 0.05 seconds
+0042.490 (0) Table wp_wc_order_coupon_lookup: finishing file(s) (2, 0.4 KB)
+0042.526 (0) Table wp_wc_order_operational_data: Total expected rows (via COUNT): 0
+0042.541 (0) Table wp_wc_order_operational_data: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1399) in 0.02 seconds
+0042.590 (0) Table wp_wc_order_operational_data: finishing file(s) (2, 0.6 KB)
+0042.626 (0) Table wp_wc_order_product_lookup: Total expected rows (approximate): 4
+0042.708 (0) Table wp_wc_order_product_lookup: Rows added in this batch (next record: 1000): 4 (uncompressed bytes in this segment=1694) in 0.08 seconds
+0042.757 (0) Table wp_wc_order_product_lookup: finishing file(s) (2, 0.6 KB)
+0042.804 (0) Table wp_wc_order_stats: Total expected rows (via COUNT): 4
+0042.824 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0042.874 (0) Table wp_wc_order_stats: Rows added in this batch (next record: 972): 4 (uncompressed bytes in this segment=1839) in 0.08 seconds
+0042.924 (0) Table wp_wc_order_stats: finishing file(s) (2, 0.7 KB)
+0042.959 (0) Table wp_wc_order_tax_lookup: Total expected rows (approximate): 0
+0042.992 (0) Table wp_wc_order_tax_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=793) in 0.03 seconds
+0043.040 (0) Table wp_wc_order_tax_lookup: finishing file(s) (2, 0.4 KB)
+0043.088 (0) Table wp_wc_orders: Total expected rows (via COUNT): 0
+0043.112 (0) Table wp_wc_orders: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1417) in 0.04 seconds
+0043.182 (0) Table wp_wc_orders: finishing file(s) (2, 0.5 KB)
+0043.231 (0) Table wp_wc_orders_meta: Total expected rows (via COUNT): 0
+0043.267 (0) Table wp_wc_orders_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=702) in 0.05 seconds
+0043.333 (0) Table wp_wc_orders_meta: finishing file(s) (2, 0.4 KB)
+0043.369 (0) Table wp_wc_product_attributes_lookup: Total expected rows (approximate): 0
+0043.416 (0) Table wp_wc_product_attributes_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=831) in 0.05 seconds
+0043.466 (0) Table wp_wc_product_attributes_lookup: finishing file(s) (2, 0.4 KB)
+0043.515 (0) Table wp_wc_product_download_directories: Total expected rows (via COUNT): 2
+0043.533 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0043.567 (0) Table wp_wc_product_download_directories: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=876) in 0.07 seconds
+0043.616 (0) Table wp_wc_product_download_directories: finishing file(s) (2, 0.5 KB)
+0043.665 (0) Table wp_wc_rate_limits: Total expected rows (via COUNT): 0
+0043.700 (0) Table wp_wc_rate_limits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=667) in 0.05 seconds
+0043.791 (0) Table wp_wc_rate_limits: finishing file(s) (2, 0.4 KB)
+0043.864 (0) Table wp_wc_webhooks: Total expected rows (via COUNT): 0
+0043.897 (0) Table wp_wc_webhooks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1071) in 0.07 seconds
+0043.950 (0) Table wp_wc_webhooks: finishing file(s) (2, 0.5 KB)
+0044.025 (0) Table wp_woocommerce_api_keys: Total expected rows (via COUNT): 0
+0044.042 (0) Table wp_woocommerce_api_keys: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=873) in 0.06 seconds
+0044.108 (0) Table wp_woocommerce_api_keys: finishing file(s) (2, 0.4 KB)
+0044.165 (0) Table wp_woocommerce_attribute_taxonomies: Total expected rows (via COUNT): 0
+0044.175 (0) Table wp_woocommerce_attribute_taxonomies: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=835) in 0.03 seconds
+0044.225 (0) Table wp_woocommerce_attribute_taxonomies: finishing file(s) (2, 0.4 KB)
+0044.277 (0) Table wp_woocommerce_downloadable_product_permissions: Total expected rows (via COUNT): 0
+0044.303 (0) Table wp_woocommerce_downloadable_product_permissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1454) in 0.04 seconds
+0044.350 (0) Table wp_woocommerce_downloadable_product_permissions: finishing file(s) (2, 0.5 KB)
+0044.425 (0) Table wp_woocommerce_log: Total expected rows (via COUNT): 0
+0044.442 (0) Table wp_woocommerce_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=642) in 0.06 seconds
+0044.509 (0) Table wp_woocommerce_log: finishing file(s) (2, 0.4 KB)
+0044.545 (0) Table wp_woocommerce_order_items: Total expected rows (via COUNT): 8
+0044.575 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0044.610 (0) Table wp_woocommerce_order_items: Rows added in this batch (next record: 11): 8 (uncompressed bytes in this segment=1128) in 0.07 seconds
+0044.659 (0) Table wp_woocommerce_order_items: finishing file(s) (2, 0.5 KB)
+0044.708 (0) Table wp_woocommerce_payment_tokens: Total expected rows (via COUNT): 0
+0044.755 (0) Table wp_woocommerce_payment_tokens: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=744) in 0.06 seconds
+0044.801 (0) Table wp_woocommerce_payment_tokens: finishing file(s) (2, 0.4 KB)
+0044.867 (0) Table wp_woocommerce_sessions: Total expected rows (via COUNT): 1
+0044.884 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0044.910 (0) Table wp_woocommerce_sessions: Rows added in this batch (next record: 297): 1 (uncompressed bytes in this segment=3342) in 0.07 seconds
+0044.993 (0) Table wp_woocommerce_sessions: finishing file(s) (2, 1.4 KB)
+0045.040 (0) Table wp_woocommerce_shipping_zone_locations: Total expected rows (via COUNT): 1
+0045.059 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0045.078 (0) Table wp_woocommerce_shipping_zone_locations: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=907) in 0.05 seconds
+0045.126 (0) Table wp_woocommerce_shipping_zone_locations: finishing file(s) (2, 0.4 KB)
+0045.188 (0) Table wp_woocommerce_shipping_zone_methods: Total expected rows (via COUNT): 1
+0045.201 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0045.219 (0) Table wp_woocommerce_shipping_zone_methods: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=849) in 0.04 seconds
+0045.268 (0) Table wp_woocommerce_shipping_zone_methods: finishing file(s) (2, 0.4 KB)
+0045.305 (0) Table wp_woocommerce_shipping_zones: Total expected rows (via COUNT): 1
+0045.318 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0045.335 (0) Table wp_woocommerce_shipping_zones: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=701) in 0.03 seconds
+0045.401 (0) Table wp_woocommerce_shipping_zones: finishing file(s) (2, 0.4 KB)
+0045.447 (0) Table wp_woocommerce_tax_rate_locations: Total expected rows (via COUNT): 0
+0045.486 (0) Table wp_woocommerce_tax_rate_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=786) in 0.05 seconds
+0045.535 (0) Table wp_woocommerce_tax_rate_locations: finishing file(s) (2, 0.4 KB)
+0045.572 (0) Table wp_woocommerce_tax_rates: Total expected rows (via COUNT): 0
+0045.586 (0) Table wp_woocommerce_tax_rates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1142) in 0.02 seconds
+0045.635 (0) Table wp_woocommerce_tax_rates: finishing file(s) (2, 0.4 KB)
+0045.671 (0) Table wp_woof_query_cache: Total expected rows (approximate): 0
+0045.695 (0) Table wp_woof_query_cache: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=457) in 0.03 seconds
+0045.743 (0) Table wp_woof_query_cache: finishing file(s) (2, 0.3 KB)
+0045.797 (0) Table wp_woof_sd: Total expected rows (via COUNT): 0
+0045.811 (0) Table wp_woof_sd: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=568) in 0.02 seconds
+0045.860 (0) Table wp_woof_sd: finishing file(s) (2, 0.4 KB)
+0045.897 (0) Table wp_woof_sd_presets: Total expected rows (via COUNT): 0
+0045.911 (0) Table wp_woof_sd_presets: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=549) in 0.02 seconds
+0045.960 (0) Table wp_woof_sd_presets: finishing file(s) (2, 0.4 KB)
+0046.044 (0) Table wp_wpforms_logs: Total expected rows (via COUNT): 2
+0046.060 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0046.095 (0) Table wp_wpforms_logs: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=939) in 0.08 seconds
+0046.160 (0) Table wp_wpforms_logs: finishing file(s) (2, 0.5 KB)
+0046.236 (0) Table wp_wpforms_payment_meta: Total expected rows (via COUNT): 0
+0046.269 (0) Table wp_wpforms_payment_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=690) in 0.07 seconds
+0046.302 (0) Table wp_wpforms_payment_meta: finishing file(s) (2, 0.4 KB)
+0046.324 (0) Table wp_wpforms_payments: Total expected rows (via COUNT): 0
+0046.336 (0) Table wp_wpforms_payments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1650) in 0.02 seconds
+0046.361 (0) Table wp_wpforms_payments: finishing file(s) (2, 0.6 KB)
+0046.386 (0) Table wp_wpforms_tasks_meta: Total expected rows (via COUNT): 4
+0046.394 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0046.412 (0) Table wp_wpforms_tasks_meta: Rows added in this batch (next record: 11): 4 (uncompressed bytes in this segment=907) in 0.03 seconds
+0046.444 (0) Table wp_wpforms_tasks_meta: finishing file(s) (2, 0.5 KB)
+0046.453 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_options.table.tmpr27554.gz (1/62/fopen): adding to final database dump
+0046.464 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_options.table.gz (2/62/fopen): adding to final database dump
+0046.469 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_users.table.tmpr4.gz (3/62/fopen): adding to final database dump
+0046.478 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_users.table.gz (4/62/fopen): adding to final database dump
+0046.486 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_usermeta.table.tmpr158.gz (5/62/fopen): adding to final database dump
+0046.494 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_usermeta.table.gz (6/62/fopen): adding to final database dump
+0046.503 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_actionscheduler_actions.table.tmpr2478.gz (7/62/fopen): adding to final database dump
+0046.511 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_actionscheduler_actions.table.gz (8/62/fopen): adding to final database dump
+0046.519 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/62/fopen): adding to final database dump
+0046.528 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_actionscheduler_claims.table.gz (10/62/fopen): adding to final database dump
+0046.536 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_actionscheduler_groups.table.tmpr16.gz (11/62/fopen): adding to final database dump
+0046.544 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_actionscheduler_groups.table.gz (12/62/fopen): adding to final database dump
+0046.553 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_actionscheduler_logs.table.tmpr7300.gz (13/62/fopen): adding to final database dump
+0046.562 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_actionscheduler_logs.table.gz (14/62/fopen): adding to final database dump
+0046.569 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_commentmeta.table.tmpr13.gz (15/62/fopen): adding to final database dump
+0046.578 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_commentmeta.table.gz (16/62/fopen): adding to final database dump
+0046.586 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_comments.table.tmpr20.gz (17/62/fopen): adding to final database dump
+0046.594 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_comments.table.gz (18/62/fopen): adding to final database dump
+0046.603 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_links.table.tmpr0.gz (19/62/fopen): adding to final database dump
+0046.611 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_links.table.gz (20/62/fopen): adding to final database dump
+0046.619 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_postmeta.table.tmpr8329.gz (21/62/fopen): adding to final database dump
+0046.630 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_postmeta.table.gz (22/62/fopen): adding to final database dump
+0046.636 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_posts.table.tmpr980.gz (23/62/fopen): adding to final database dump
+0046.648 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_posts.table.gz (24/62/fopen): adding to final database dump
+0046.653 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_term_relationships.table.tmpr100001.gz (25/62/fopen): adding to final database dump
+0046.661 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_term_relationships.table.gz (26/62/fopen): adding to final database dump
+0046.669 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_term_taxonomy.table.tmpr63.gz (27/62/fopen): adding to final database dump
+0046.703 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_term_taxonomy.table.gz (28/62/fopen): adding to final database dump
+0046.719 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_termmeta.table.tmpr150.gz (29/62/fopen): adding to final database dump
+0046.728 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_termmeta.table.gz (30/62/fopen): adding to final database dump
+0046.736 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_terms.table.tmpr63.gz (31/62/fopen): adding to final database dump
+0046.761 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_terms.table.gz (32/62/fopen): adding to final database dump
+0046.769 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_category_lookup.table.tmpr1001.gz (33/62/fopen): adding to final database dump
+0046.778 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_category_lookup.table.gz (34/62/fopen): adding to final database dump
+0046.786 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_product_meta_lookup.table.tmpr699.gz (35/62/fopen): adding to final database dump
+0046.794 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_product_meta_lookup.table.gz (36/62/fopen): adding to final database dump
+0046.803 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_reserved_stock.table.tmpr1.gz (37/62/fopen): adding to final database dump
+0046.811 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_reserved_stock.table.gz (38/62/fopen): adding to final database dump
+0046.819 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_tax_rate_classes.table.tmpr3.gz (39/62/fopen): adding to final database dump
+0046.828 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_tax_rate_classes.table.gz (40/62/fopen): adding to final database dump
+0046.836 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_order_itemmeta.table.tmpr89.gz (41/62/fopen): adding to final database dump
+0046.844 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_order_itemmeta.table.gz (42/62/fopen): adding to final database dump
+0046.853 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_payment_tokenmeta.table.tmpr0.gz (43/62/fopen): adding to final database dump
+0046.861 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_payment_tokenmeta.table.gz (44/62/fopen): adding to final database dump
+0046.869 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_e_events.table.tmpr0.gz (45/62/fopen): adding to final database dump
+0046.878 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_e_events.table.gz (46/62/fopen): adding to final database dump
+0046.886 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_jetpack_sync_queue.table.tmpr44.gz (47/62/fopen): adding to final database dump
+0046.894 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_jetpack_sync_queue.table.gz (48/62/fopen): adding to final database dump
+0046.903 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_admin_note_actions.table.tmpr6820.gz (49/62/fopen): adding to final database dump
+0046.911 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_admin_note_actions.table.gz (50/62/fopen): adding to final database dump
+0046.919 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_admin_notes.table.tmpr76.gz (51/62/fopen): adding to final database dump
+0046.928 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_admin_notes.table.gz (52/62/fopen): adding to final database dump
+0046.936 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_customer_lookup.table.tmpr5.gz (53/62/fopen): adding to final database dump
+0046.944 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_customer_lookup.table.gz (54/62/fopen): adding to final database dump
+0046.953 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_download_log.table.tmpr0.gz (55/62/fopen): adding to final database dump
+0046.961 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_download_log.table.gz (56/62/fopen): adding to final database dump
+0046.969 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_addresses.table.tmpr0.gz (57/62/fopen): adding to final database dump
+0046.978 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_addresses.table.gz (58/62/fopen): adding to final database dump
+0046.986 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_coupon_lookup.table.tmpr1.gz (59/62/fopen): adding to final database dump
+0047.053 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_coupon_lookup.table.gz (60/62/fopen): adding to final database dump
+0047.069 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_operational_data.table.tmpr0.gz (61/62/fopen): adding to final database dump
+0047.086 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_operational_data.table.gz (62/62/fopen): adding to final database dump
+0047.094 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_product_lookup.table.tmpr1001.gz (63/62/fopen): adding to final database dump
+0047.103 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_product_lookup.table.gz (64/62/fopen): adding to final database dump
+0047.111 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_stats.table.tmpr973.gz (65/62/fopen): adding to final database dump
+0047.128 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_stats.table.gz (66/62/fopen): adding to final database dump
+0047.136 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_tax_lookup.table.tmpr1.gz (67/62/fopen): adding to final database dump
+0047.145 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_order_tax_lookup.table.gz (68/62/fopen): adding to final database dump
+0047.153 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_orders.table.tmpr0.gz (69/62/fopen): adding to final database dump
+0047.161 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_orders.table.gz (70/62/fopen): adding to final database dump
+0047.170 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_orders_meta.table.tmpr0.gz (71/62/fopen): adding to final database dump
+0047.178 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_orders_meta.table.gz (72/62/fopen): adding to final database dump
+0047.186 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_product_attributes_lookup.table.tmpr1.gz (73/62/fopen): adding to final database dump
+0047.195 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_product_attributes_lookup.table.gz (74/62/fopen): adding to final database dump
+0047.203 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_product_download_directories.table.tmpr3.gz (75/62/fopen): adding to final database dump
+0047.211 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_product_download_directories.table.gz (76/62/fopen): adding to final database dump
+0047.220 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_rate_limits.table.tmpr0.gz (77/62/fopen): adding to final database dump
+0047.228 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_rate_limits.table.gz (78/62/fopen): adding to final database dump
+0047.236 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_webhooks.table.tmpr0.gz (79/62/fopen): adding to final database dump
+0047.245 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wc_webhooks.table.gz (80/62/fopen): adding to final database dump
+0047.253 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_api_keys.table.tmpr0.gz (81/62/fopen): adding to final database dump
+0047.261 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_api_keys.table.gz (82/62/fopen): adding to final database dump
+0047.270 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_attribute_taxonomies.table.tmpr0.gz (83/62/fopen): adding to final database dump
+0047.278 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_attribute_taxonomies.table.gz (84/62/fopen): adding to final database dump
+0047.286 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_downloadable_product_permissions.table.tmpr0.gz (85/62/fopen): adding to final database dump
+0047.295 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_downloadable_product_permissions.table.gz (86/62/fopen): adding to final database dump
+0047.303 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_log.table.tmpr0.gz (87/62/fopen): adding to final database dump
+0047.311 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_log.table.gz (88/62/fopen): adding to final database dump
+0047.320 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_order_items.table.tmpr12.gz (89/62/fopen): adding to final database dump
+0047.328 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_order_items.table.gz (90/62/fopen): adding to final database dump
+0047.336 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_payment_tokens.table.tmpr0.gz (91/62/fopen): adding to final database dump
+0047.345 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_payment_tokens.table.gz (92/62/fopen): adding to final database dump
+0047.353 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_sessions.table.tmpr298.gz (93/62/fopen): adding to final database dump
+0047.361 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_sessions.table.gz (94/62/fopen): adding to final database dump
+0047.370 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_shipping_zone_locations.table.tmpr2.gz (95/62/fopen): adding to final database dump
+0047.378 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_shipping_zone_locations.table.gz (96/62/fopen): adding to final database dump
+0047.386 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_shipping_zone_methods.table.tmpr2.gz (97/62/fopen): adding to final database dump
+0047.395 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_shipping_zone_methods.table.gz (98/62/fopen): adding to final database dump
+0047.411 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_shipping_zones.table.tmpr2.gz (99/62/fopen): adding to final database dump
+0047.461 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_shipping_zones.table.gz (100/62/fopen): adding to final database dump
+0047.478 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_tax_rate_locations.table.tmpr0.gz (101/62/fopen): adding to final database dump
+0047.495 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_tax_rate_locations.table.gz (102/62/fopen): adding to final database dump
+0047.511 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_tax_rates.table.tmpr0.gz (103/62/fopen): adding to final database dump
+0047.553 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woocommerce_tax_rates.table.gz (104/62/fopen): adding to final database dump
+0047.570 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woof_query_cache.table.tmpr1.gz (105/62/fopen): adding to final database dump
+0047.587 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woof_query_cache.table.gz (106/62/fopen): adding to final database dump
+0047.611 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woof_sd.table.tmpr0.gz (107/62/fopen): adding to final database dump
+0047.637 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woof_sd.table.gz (108/62/fopen): adding to final database dump
+0047.653 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woof_sd_presets.table.tmpr0.gz (109/62/fopen): adding to final database dump
+0047.670 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_woof_sd_presets.table.gz (110/62/fopen): adding to final database dump
+0047.695 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wpforms_logs.table.tmpr3.gz (111/62/fopen): adding to final database dump
+0047.720 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wpforms_logs.table.gz (112/62/fopen): adding to final database dump
+0047.736 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wpforms_payment_meta.table.tmpr0.gz (113/62/fopen): adding to final database dump
+0047.753 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wpforms_payment_meta.table.gz (114/62/fopen): adding to final database dump
+0047.770 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wpforms_payments.table.tmpr0.gz (115/62/fopen): adding to final database dump
+0047.795 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wpforms_payments.table.gz (116/62/fopen): adding to final database dump
+0047.820 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wpforms_tasks_meta.table.tmpr12.gz (117/62/fopen): adding to final database dump
+0047.837 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db-table-wp_wpforms_tasks_meta.table.gz (118/62/fopen): adding to final database dump
+0047.859 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db.gz: finished writing out complete database file (752.2 KB)
+0047.962 (0) Total database tables backed up: 59 (backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db.gz, size: 770342, sha1: 30e3dbb71caecda6afaa5738475957d95e57a812, sha256: 4c819842bc82660dcc4458a18d4a2530b81c9e66acbb7f78002b5a6ea069c306)
+0048.037 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-plugins.zip: plugins: This file has already been successfully processed
+0048.062 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-themes.zip: themes: This file has already been successfully processed
+0048.078 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-uploads.zip: uploads: This file has already been successfully processed
+0048.095 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-mu-plugins.zip: mu-plugins: This file has already been successfully processed
+0048.112 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-others.zip: others: This file has already been successfully processed
+0048.137 (0) backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db.gz: db: This file has not yet been successfully uploaded: will queue
+0048.153 (0) Saving backup history. Total backup size: 170.7 MB
+0048.187 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0048.245 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0048.262 (0) No remote despatch: user chose no remote backup service
+0048.279 (0) Recording as successfully uploaded: backup_2026-03-28-2346_ReisampIrvy039s_Shop_e3f078617c42-db.gz
+0048.337 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0048.355 (0) Number of backup sets in history: 1; groups (db): 1
+0048.379 (0) Examining (for databases) backup set with group_id=0, nonce=e3f078617c42, datestamp=1774741582 (Mar 28 2026 23:46:22)
+0048.395 (0) This backup set is the backup set just made, so will not be deleted.
+0048.395 (0) Number of backup sets in history: 1; groups (files): 1
+0048.412 (0) Examining (for files) backup set with nonce=e3f078617c42, datestamp=1774741582 (Mar 28 2026 23:46:22)
+0048.412 (0) This backup set is the backup set just made, so will not be deleted.
+0048.428 (0) This backup set is the backup set just made, so will not be deleted.
+0048.429 (0) This backup set is the backup set just made, so will not be deleted.
+0048.429 (0) This backup set is the backup set just made, so will not be deleted.
+0048.429 (0) This backup set is the backup set just made, so will not be deleted.
+0048.429 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0048.445 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0048.487 (0) Resume backup (e3f078617c42, 0): finish run
+0048.553 (0) Decremented the semaphore (fd) by 1
+0048.587 (0) Semaphore (fd) unlocked
+0048.604 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0048.663 (0) No email will/can be sent - the user has not configured an email address.
+0048.679 (0) The backup succeeded and is now complete

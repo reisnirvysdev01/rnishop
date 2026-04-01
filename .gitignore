@@ -1,0 +1,22 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+# Uploads (IMPORTANT)
+wp-content/uploads/
+
+# Cache & logs
+wp-content/cache/
+*.log
+
+# Environment files
+.env
+wp-config.php
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Backups
+*.zip
+*.sql
